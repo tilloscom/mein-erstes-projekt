@@ -5,7 +5,7 @@ Willkommen! Dieses Repository dient als Übungsprojekt zum Kennenlernen von Git 
 ## Funktionen
 
 - Einfache Projektstruktur
-- Klare Dokumentaton
+- Klare Dokumentation
 - Guter Startpunkt für neue Projekte
 
 ## Erste Schritte
